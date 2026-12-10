@@ -90,7 +90,7 @@ export const films: Film[] = [
 		year: 1999,
 		director: 'Paul Sirmons',
 		synopsis:
-			'At a rundown seaside carnival, an aging tightrope walker and a young boy — each carrying his own quiet grief — form an unlikely friendship that pulls them both back toward life. A gentle story about family found rather than born.',
+			'Eleven-year-old Cory (Dan Byrd) is a foster child nobody wants. Carlotta (Academy Award-nominee Julie Harris) is an elderly woman the world has forgotten. An unwanted boy and a forgotten old lady find running away to join the circus is really coming home.',
 		date: 'Friday, December 11',
 		iso: '2026-12-11',
 		time: 'Doors 6:00 PM · Film 6:30 PM',
